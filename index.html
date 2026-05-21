@@ -1,0 +1,73 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gerador de QR Code - GitHub</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      background: #f4f4f9;
+    }
+    .card {
+      width: min(520px, 90vw);
+      background: #ffffff;
+      border-radius: 24px;
+      padding: 28px;
+      box-shadow: 0 20px 45px rgba(15, 23, 42, 0.08);
+      text-align: center;
+    }
+    h1 {
+      margin: 0 0 18px;
+      font-size: clamp(1.5rem, 2vw, 2.2rem);
+    }
+    form {
+      display: grid;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    input,
+    button {
+      width: 100%;
+      padding: 14px 16px;
+      border-radius: 12px;
+      border: 1px solid #d1d5db;
+      font-size: 1rem;
+    }
+    button {
+      background: #2563eb;
+      color: white;
+      border-color: transparent;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    button:hover {
+      background: #1d4ed8;
+    }
+    #qrcode {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      padding: 16px;
+      background: #f8fafc;
+      border-radius: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>QR Code para o GitHub</h1>
+    <form id="form">
+      <input id="url" type="url" required placeholder="https://github.com/seu-usuario" value="https://github.com/Danilo3190" />
+      <button type="submit">Gerar QR</button>
+    </form>
+    <div id="qrcode"></div>
+  </div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
